@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#F7FBFB] text-[#1F2937] font-sans antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-4 py-2 bg-[#4FA8A8] text-white rounded-[10px] font-medium transition-all hover:bg-[#3D9797] focus:outline-none focus:ring-2 focus:ring-[#4FA8A8] focus:ring-offset-2;
+  }
+  
+  .btn-secondary {
+    @apply px-4 py-2 bg-white text-[#1F2937] border border-[#DCEAEA] rounded-[10px] font-medium transition-colors hover:bg-[#EAF6F5] hover:text-[#4FA8A8] focus:outline-none focus:ring-2 focus:ring-[#4FA8A8] focus:ring-offset-2;
+  }
+  
+  .btn-danger {
+    @apply px-4 py-2 bg-[#EF4444] text-white rounded-[10px] font-medium transition-colors hover:brightness-90 focus:outline-none focus:ring-2 focus:ring-[#EF4444] focus:ring-offset-2;
+  }
+  
+  .input-field {
+    @apply w-full h-[44px] px-3 py-2 bg-white border border-[#DCEAEA] rounded-md focus:outline-none focus:ring-2 focus:ring-[#4FA8A8] focus:border-transparent transition-shadow text-[#1F2937] placeholder-[#94A3B8];
+  }
+
+  .section-label {
+    @apply uppercase text-[11px] font-bold tracking-wider text-[#94A3B8];
+  }
+  
+  .hover-lift {
+    @apply transition-all duration-200 hover:-translate-y-1 hover:shadow-[0px_8px_20px_rgba(0,0,0,0.08)];
+  }
+}
